@@ -1,4 +1,4 @@
-# Hi, I'm **yassish** 👋
+# Hi, I'm **Yasir ÖZYÜREK** 👋
 
 **Frontend-Focused Developer · Vanilla HTML / CSS / JavaScript**
 
