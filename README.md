@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/yassish.png" width="150" alt="yassish" />
 
 # Merhaba, ben **yassish** 👋
 
