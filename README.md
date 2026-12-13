@@ -10,7 +10,7 @@
 
 I enjoy building products with core web technologies without relying on heavy frameworks. I mostly focus on mobile-first design and care about making interfaces both visually appealing and genuinely user-friendly.
 
-- 🔭 Currently working on: **Vadesi** — invoice and subscription tracking
-- 🌱 Currently learning: JavaScript and interactive web interfaces
-- 💬 Contact me for questions or collaborations: [**yasirozyurek2@gmail.com**](mailto:yasirozyurek2@gmail.com)
-- ⚡ My approach: Minimal dependencies, clean code.
+💻 Aspiring Full-Stack Developer
+🌐 HTML • CSS • Python
+🤖 Exploring AI & New Technologies
+🚀 Learning, Building & Growing.
