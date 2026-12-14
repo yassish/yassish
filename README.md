@@ -8,6 +8,8 @@
 
 ### About Me
 
+https://yasirozyurekk.netlify.app/
+
 I enjoy building products with core web technologies without relying on heavy frameworks. I mostly focus on mobile-first design and care about making interfaces both visually appealing and genuinely user-friendly.
 
 💻 Aspiring Full-Stack Developer
