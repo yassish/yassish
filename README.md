@@ -2,26 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Yasir Özyürek — arayüz odaklı geliştirici. HTML / CSS / JavaScript" />
 
-<br />
-
-[![Portfolyo](https://img.shields.io/badge/Portfolyo-yasirozyurekk.netlify.app-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://yasirozyurekk.netlify.app/)
-[![Email](https://img.shields.io/badge/Email-yasirozyurek2%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yasirozyurek2@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-yassish-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yassish)
-
 </div>
-
----
-
-### Hakkımda
-
-İstanbul'da, Bilişim Okulu'nda 11. sınıf öğrencisiyim. **Web geliştirme, arayüz tasarımı ve yapay zekâ** ile ilgileniyorum.
-Framework kalabalığına girmeden, **temel web teknolojileriyle** hem iyi görünen hem de gerçekten çalışan ürünler çıkarmayı seviyorum.
-Bir şeyin nasıl çalıştığını merak ettiğimde durmam; açarım, kurcalarım, denerim. En iyi öğrenme biçimimin üretmek olduğuna inanıyorum.
-
-- 🔭 Şu sıralar: **[Engram](https://github.com/yassish/engram)** — Hopfield ağı ile etkileşimli hafıza laboratuvarı (NeuroAI Hackathon) ve **[Vadesi](https://github.com/yassish/vadesi)** — fatura ve abonelik takibi
-- 🌱 Öğrenmeye devam ettiğim alanlar: JavaScript ile etkileşimli arayüzler, Python, C# ve yapay zekâ destekli kodlama
-- 💬 Soru sormak ya da iş birliği yapmak için: **yasirozyurek2@gmail.com**
-- ⚡ Kısa tercih: az bağımlılık, temiz kod, mobil öncelikli tasarım
 
 ---
 
