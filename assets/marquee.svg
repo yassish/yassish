@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="60" viewBox="0 0 1200 60" role="img" aria-label="Teknolojiler: HTML5, CSS3, JavaScript, Python, C#, Node.js, Git">
+  <defs>
+    <linearGradient id="mfade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.07" stop-color="#ffffff"/>
+      <stop offset="0.93" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#000000"/>
+    </linearGradient>
+    <mask id="mmask"><rect width="1200" height="60" fill="url(#mfade)"/></mask>
+  </defs>
+  <g mask="url(#mmask)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1459 0" dur="26.53s" repeatCount="indefinite"/>
+      <rect x="0.0" y="9" width="94" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="21.0" cy="30" r="4.2" fill="#e34f26"/>
+      <text x="55.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">HTML5</text>
+      <rect x="104.0" y="9" width="85" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="125.0" cy="30" r="4.2" fill="#1572b6"/>
+      <text x="154.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">CSS3</text>
+      <rect x="199.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="220.0" cy="30" r="4.2" fill="#f7df1e"/>
+      <text x="275.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">JavaScript</text>
+      <rect x="346.0" y="9" width="102" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="367.0" cy="30" r="4.2" fill="#3776ab"/>
+      <text x="405.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Python</text>
+      <rect x="458.0" y="9" width="67" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="479.0" cy="30" r="4.2" fill="#8b5cf6"/>
+      <text x="499.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">C#</text>
+      <rect x="535.0" y="9" width="111" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="556.0" cy="30" r="4.2" fill="#339933"/>
+      <text x="598.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Node.js</text>
+      <rect x="656.0" y="9" width="76" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="677.0" cy="30" r="4.2" fill="#f05032"/>
+      <text x="702.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Git</text>
+      <rect x="742.0" y="9" width="181" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="763.0" cy="30" r="4.2" fill="#22d3ee"/>
+      <text x="840.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Arayüz Tasarımı</text>
+      <rect x="933.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="954.0" cy="30" r="4.2" fill="#a78bfa"/>
+      <text x="1009.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Yapay Zekâ</text>
+      <rect x="1080.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1101.0" cy="30" r="4.2" fill="#38bdf8"/>
+      <text x="1156.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Responsive</text>
+      <rect x="1227.0" y="9" width="128" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1248.0" cy="30" r="4.2" fill="#34d399"/>
+      <text x="1299.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Temiz Kod</text>
+      <rect x="1365.0" y="9" width="94" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1386.0" cy="30" r="4.2" fill="#f472b6"/>
+      <text x="1420.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Merak</text>
+      <rect x="1459.0" y="9" width="94" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1480.0" cy="30" r="4.2" fill="#e34f26"/>
+      <text x="1514.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">HTML5</text>
+      <rect x="1563.0" y="9" width="85" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1584.0" cy="30" r="4.2" fill="#1572b6"/>
+      <text x="1613.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">CSS3</text>
+      <rect x="1658.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1679.0" cy="30" r="4.2" fill="#f7df1e"/>
+      <text x="1734.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">JavaScript</text>
+      <rect x="1805.0" y="9" width="102" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1826.0" cy="30" r="4.2" fill="#3776ab"/>
+      <text x="1864.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Python</text>
+      <rect x="1917.0" y="9" width="67" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="1938.0" cy="30" r="4.2" fill="#8b5cf6"/>
+      <text x="1958.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">C#</text>
+      <rect x="1994.0" y="9" width="111" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2015.0" cy="30" r="4.2" fill="#339933"/>
+      <text x="2057.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Node.js</text>
+      <rect x="2115.0" y="9" width="76" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2136.0" cy="30" r="4.2" fill="#f05032"/>
+      <text x="2161.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Git</text>
+      <rect x="2201.0" y="9" width="181" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2222.0" cy="30" r="4.2" fill="#22d3ee"/>
+      <text x="2299.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Arayüz Tasarımı</text>
+      <rect x="2392.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2413.0" cy="30" r="4.2" fill="#a78bfa"/>
+      <text x="2468.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Yapay Zekâ</text>
+      <rect x="2539.0" y="9" width="137" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2560.0" cy="30" r="4.2" fill="#38bdf8"/>
+      <text x="2615.5" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Responsive</text>
+      <rect x="2686.0" y="9" width="128" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2707.0" cy="30" r="4.2" fill="#34d399"/>
+      <text x="2758.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Temiz Kod</text>
+      <rect x="2824.0" y="9" width="94" height="42" rx="21" fill="#111b2e" stroke="#26344f" stroke-width="1"/>
+      <circle cx="2845.0" cy="30" r="4.2" fill="#f472b6"/>
+      <text x="2879.0" y="35.4" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0">Merak</text>
+    </g>
+  </g>
+</svg>

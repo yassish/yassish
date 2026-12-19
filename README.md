@@ -1,12 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/yassish.png" width="140" alt="yassish" />
-
-# Merhaba, ben Yasir Özyürek 👋
-
-**Arayüz odaklı geliştirici · HTML / CSS / JavaScript**
-
-<i>Merak ettiğim şeyleri kurcalayarak öğreniyor, öğrendiklerimi küçük ama özenli projelere dönüştürüyorum.</i>
+<img src="assets/banner.svg" width="100%" alt="Yasir Özyürek — arayüz odaklı geliştirici. HTML / CSS / JavaScript" />
 
 <br />
 
@@ -33,17 +27,7 @@ Bir şeyin nasıl çalıştığını merak ettiğimde durmam; açarım, kurcalar
 
 ### Teknolojiler
 
-<div align="left">
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+<img src="assets/marquee.svg" width="100%" alt="Teknolojiler: HTML5, CSS3, JavaScript, Python, C#, Node.js, Git" />
 
 ---
 
